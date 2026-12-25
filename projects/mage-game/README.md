@@ -57,3 +57,10 @@
 - 後段怪物造型與法師圖是否滿意。
 - 目前高怪血 / 高怪傷節奏是否合適。
 - 之後新章節、4 轉或新系統先在 Issue 討論再做。
+
+## 角色像素素材（GPT，2026-12-25）
+
+- 新增 8 個職業角色 ID：`beginner`、`mage`、`ice-lightning-mage`、`fire-poison-mage`、`priest`、`ice-lightning-archmage`、`fire-poison-archmage`、`bishop`。
+- 素材位於 `assets/characters/`，含 Sprite Atlas 與 `sprite-manifest.json`。
+- 目前為靜止朝右角色圖，尚無行走／攻擊動畫。
+- 遊戲本體在 Muse Space；取得可編輯入口或匯出程式碼後，再完成轉職觸發及遊戲內角色替換。

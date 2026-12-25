@@ -1,0 +1,21 @@
+{
+  "format": "PNG indexed-color sprite atlas",
+  "image": "mage-classes-atlas.png",
+  "width": 288,
+  "height": 192,
+  "columns": 4,
+  "rows": 2,
+  "cell_width": 72,
+  "cell_height": 96,
+  "frames": [
+    {"id":"beginner","name_zh":"初心者","x":6,"y":8,"width":60,"height":80,"facing":"right","pose":"idle"},
+    {"id":"mage","name_zh":"法師","x":78,"y":8,"width":60,"height":80,"facing":"right","pose":"idle"},
+    {"id":"ice-lightning-mage","name_zh":"冰雷法師","x":150,"y":8,"width":60,"height":80,"facing":"right","pose":"idle"},
+    {"id":"fire-poison-mage","name_zh":"火毒法師","x":222,"y":8,"width":60,"height":80,"facing":"right","pose":"idle"},
+    {"id":"priest","name_zh":"祭司","x":6,"y":104,"width":60,"height":80,"facing":"right","pose":"idle"},
+    {"id":"ice-lightning-archmage","name_zh":"冰雷魔導士","x":78,"y":104,"width":60,"height":80,"facing":"right","pose":"idle"},
+    {"id":"fire-poison-archmage","name_zh":"火毒魔導士","x":150,"y":104,"width":60,"height":80,"facing":"right","pose":"idle"},
+    {"id":"bishop","name_zh":"祭司長老","x":222,"y":104,"width":60,"height":80,"facing":"right","pose":"idle"}
+  ],
+  "note": "原創像素風職業角色；目前只有朝右的靜止姿勢，不含行走或攻擊動畫影格。"
+}
